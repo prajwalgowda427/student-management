@@ -2,7 +2,7 @@
 
 Full-stack student records app: Spring Boot 3.4 (Java 17) + MySQL 8.4 backend, React 19 + Vite + Tailwind frontend served by Nginx.
 
-## Run everything with Docker (no Java/Node/MySQL install needed)
+## Run everything with Docker
 
 Prerequisite: Docker Desktop is running.
 
